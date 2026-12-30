@@ -1,0 +1,48 @@
+{
+ "repo": "38000-buildings-apis-for-agents-by-agentpopulation",
+ "title": "Buildings API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 38201,
+ "unique_urls": 38201,
+ "services": 6038,
+ "formats": {
+  "xml": 428,
+  "json": 36908,
+  "csv": 342,
+  "geojson": 523
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 17043,
+  "Government & Open Data": 13683,
+  "Transport & Mobility": 2206,
+  "Statistics & Economy": 1180,
+  "Hydrology & Oceans": 1075,
+  "Environment": 936,
+  "Hazards": 844,
+  "Weather & Climate": 386,
+  "Energy": 293,
+  "Science": 180,
+  "Health": 144,
+  "Maritime": 132,
+  "Aviation": 72,
+  "Finance": 27
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `building, buildings, footprint, footprints, gebaeude`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Buildings_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 38201
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
